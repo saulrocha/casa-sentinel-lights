@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Data lives in the user's external Supabase project (client in src/lib/supabase-externo.ts with the publishable key); do not enable Lovable Cloud or create tables. Why: user owns existing schema.
+- mqtt.js is loaded via dynamic import inside useEffect. Why: browser-only, must not run during SSR.

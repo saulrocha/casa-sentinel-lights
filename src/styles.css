@@ -62,6 +62,14 @@
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
+  --color-ok: var(--ok);
+  --color-ok-foreground: var(--ok-foreground);
+  --color-aviso: var(--aviso);
+  --color-aviso-foreground: var(--aviso-foreground);
+  --color-claro: var(--claro);
+  --color-claro-foreground: var(--claro-foreground);
+  --color-escuro: var(--escuro);
+  --color-escuro-foreground: var(--escuro-foreground);
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
@@ -74,13 +82,21 @@
 
 :root {
   --radius: 0.625rem;
+  --ok: oklch(0.45 0.13 150);
+  --ok-foreground: oklch(1 0 0);
+  --aviso: oklch(0.6 0.19 45);
+  --aviso-foreground: oklch(0.15 0 0);
+  --claro: oklch(0.88 0.17 95);
+  --claro-foreground: oklch(0.15 0 0);
+  --escuro: oklch(0.3 0.12 275);
+  --escuro-foreground: oklch(1 0 0);
   --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --foreground: oklch(0.1 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.129 0.042 264.695);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
+  --primary: oklch(0.42 0.2 260);
   --primary-foreground: oklch(0.984 0.003 247.858);
   --secondary: oklch(0.968 0.007 247.896);
   --secondary-foreground: oklch(0.208 0.042 265.755);
@@ -149,6 +165,7 @@
     border-color: var(--color-border);
   }
 
+  html { font-size: 18px; }
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
